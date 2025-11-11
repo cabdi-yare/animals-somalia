@@ -1,0 +1,155 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    background-color: #FFFFFF;
+    color: black;
+    box-shadow: 5px 10px 20px rgba(0,0,0,0.1);
+}
+
+header ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    align-items: center;
+    font-size: 20px;
+}
+
+header ul a {
+    text-decoration: none;
+    color: black;
+}
+
+
+.card img{
+    width: 200px;
+    height: 200px;
+}
+
+.general h1 {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.cards {
+    display: flex;
+    gap: 50px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+
+.card {
+border: 1px solid #ddd;
+border-radius: 8px;
+padding: 10px;
+width: 250px;
+text-align: center;
+box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+margin: 15px;
+background: white;
+}
+
+.card img {
+      width: 100%;
+      border-radius: 8px;
+}
+.btn-contact {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 15px;
+      background-color: chocolate;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+}
+
+.btn-contact:hover {
+    background-color: coral;
+}
+
+/*  */
+
+footer {
+    padding: 30px;
+    background-color: black;
+    height: 230px;
+     margin-top: 100px;
+}
+
+.hoose {
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+
+.hoos h1 {
+    margin-bottom: 16px;
+}
+
+.hoos h3 {
+    margin-top: 24px;
+}
+
+.hoos ul li{
+    list-style: none;
+    padding: 1px;
+    margin-top: 8px;
+}
+
+.hoos ul {
+    color: gray;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    header ul {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 15px;
+    }
+    header ul li {
+        margin: 10px 0;
+    }
+
+    .cards {
+        flex-direction: column;
+        margin-left: 0px;
+    }
+
+    .card {
+        width: 350px;
+        margin-left: 10px;
+    }
+
+        
+    /* footer */
+    @media (max-width: 768px) {
+
+    footer {
+        height: 550px;
+    }
+    footer .hoose {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+
+    }
+    footer .hoos {
+        /* margin: 20px 0; */
+    }
+}
+
+}
+
+
